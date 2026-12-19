@@ -1,4 +1,4 @@
  # Angelicxc
 
-$${\color{#C1EDCC}The \space \color{#B0C0BC}life \space \color{A7A7A9}I \space knew \space \color{#DA9F93}before \space .}$$
+$${\color{#37123C}The \space \color{#7D82B8}life \space \color{B7E3CC}I \space knew \space \color{#8E8358}before \space .}$$
 
